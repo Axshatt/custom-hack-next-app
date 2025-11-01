@@ -38,7 +38,7 @@ Set your Lingo.dev API key as `LINGODOTDEV_API_KEY` (or login via `npx lingo.dev
 
 Next.js application is localized using Lingo.dev Compiler.
 
-- https://lingo.dev/en/compiler/frameworks/nextjs
+- https://lingo.dev/en/compiler/frameworks/nextjs-app-router
 
 #### CLI
 
